@@ -1,0 +1,72 @@
+﻿@page "/palays"
+@rendermode InteractiveServer
+@using Domain.Models
+@using Framework.Services
+@inject IPalayService PalayService
+@inject NavigationManager Navigation
+@inject IJSRuntime JS
+
+<h3>Palays</h3>
+
+<div class="mb-2">
+    <input class="form-control d-inline-block w-50" @bind="searchText" placeholder="Search..." />
+    <button class="btn btn-sm btn-primary ms-2" @onclick="SearchAsync">Search</button>
+    <a class="btn btn-sm btn-success ms-2" href="/add_palay">Add Palay</a>
+    <button class="btn btn-sm btn-info ms-2" @onclick="LoadPalaysAsync">Refresh</button>
+</div>
+
+<p>Total Palays: @palays.Count</p>
+
+<table class="table table-sm">
+    <thead>
+        <tr>
+            <th>Code</th>
+            <th>Title</th>
+            <th>Credit</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in palays)
+        {
+            <tr>
+                <td>@p.PalayCode</td>
+                <td>@p.PalayTitle</td>
+                <td>@p.PalayCredit</td>
+                <td>
+                    <a class="btn btn-sm btn-primary me-1" href="@($"/edit_palay/{p.PalayId}")">Edit</a>
+                    <button class="btn btn-sm btn-danger" @onclick="() => ConfirmDelete(p.PalayId)">Delete</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    List<Palay> palays = new();
+    string searchText = "";
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadPalaysAsync();
+    }
+
+    async Task LoadPalaysAsync()
+    {
+        palays = (await Task.Run(() => PalayService.GetPalays())).ToList();
+    }
+
+    async Task SearchAsync()
+    {
+        palays = (await Task.Run(() => PalayService.SearchPalays(searchText))).ToList();
+    }
+
+    async Task ConfirmDelete(string id)
+    {
+        var ok = await JS.InvokeAsync<bool>("confirm", $"Delete Palay #{id}?");
+        if (!ok) return;
+
+        await Task.Run(() => PalayService.RemovePalay(id));
+        await LoadPalaysAsync();
+    }
+}

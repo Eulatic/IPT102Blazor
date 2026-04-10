@@ -1,0 +1,8 @@
+﻿CREATE TABLE [dbo].[Palay]
+(
+    PalayId NVARCHAR(50) NOT NULL PRIMARY KEY,
+    PalayCode NVARCHAR(50) NOT NULL,
+    PalayTitle NVARCHAR(150) NOT NULL,
+    PalayCredit DECIMAL(18,2) NOT NULL,
+    DateCreated DATETIME NOT NULL DEFAULT GETDATE()
+);

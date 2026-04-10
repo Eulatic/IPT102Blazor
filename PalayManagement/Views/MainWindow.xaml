@@ -1,0 +1,14 @@
+﻿<Window x:Class="PalayManagement.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Palay Management System"
+        Height="600"
+        Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#F4F6F9">
+
+    <Grid>
+        <ContentControl Content="{Binding CurrentView}" />
+    </Grid>
+
+</Window>

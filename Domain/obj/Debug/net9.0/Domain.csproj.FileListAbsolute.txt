@@ -1,0 +1,22 @@
+D:\EulaticIPT102\EulaticPalayManagement\Domain\bin\Debug\net9.0\Domain.deps.json
+D:\EulaticIPT102\EulaticPalayManagement\Domain\bin\Debug\net9.0\Domain.dll
+D:\EulaticIPT102\EulaticPalayManagement\Domain\bin\Debug\net9.0\Domain.pdb
+D:\EulaticIPT102\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\EulaticIPT102\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+D:\EulaticIPT102\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+D:\EulaticIPT102\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+D:\EulaticIPT102\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.dll
+D:\EulaticIPT102\EulaticPalayManagement\Domain\obj\Debug\net9.0\refint\Domain.dll
+D:\EulaticIPT102\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.pdb
+D:\EulaticIPT102\EulaticPalayManagement\Domain\obj\Debug\net9.0\ref\Domain.dll
+D:\Mga sawi sa pag ibig\EulaticPalayManagement\Domain\bin\Debug\net9.0\Domain.deps.json
+D:\Mga sawi sa pag ibig\EulaticPalayManagement\Domain\bin\Debug\net9.0\Domain.dll
+D:\Mga sawi sa pag ibig\EulaticPalayManagement\Domain\bin\Debug\net9.0\Domain.pdb
+D:\Mga sawi sa pag ibig\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mga sawi sa pag ibig\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+D:\Mga sawi sa pag ibig\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+D:\Mga sawi sa pag ibig\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+D:\Mga sawi sa pag ibig\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.dll
+D:\Mga sawi sa pag ibig\EulaticPalayManagement\Domain\obj\Debug\net9.0\refint\Domain.dll
+D:\Mga sawi sa pag ibig\EulaticPalayManagement\Domain\obj\Debug\net9.0\Domain.pdb
+D:\Mga sawi sa pag ibig\EulaticPalayManagement\Domain\obj\Debug\net9.0\ref\Domain.dll

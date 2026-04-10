@@ -1,0 +1,56 @@
+﻿@page "/edit_palay/{Id}"
+@rendermode InteractiveServer
+@using Domain.Models
+@using Framework.Services
+@inject IPalayService PalayService
+@inject NavigationManager Navigation
+
+<h3>Edit Palay</h3>
+
+@if (palay == null)
+{
+    <p>Loading...</p>
+}
+else
+{
+    <div class="mb-2">
+        <label>Palay Code</label><br />
+        <InputText class="form-control" @bind-Value="palay.PalayCode" />
+    </div>
+
+    <div class="mb-2">
+        <label>Palay Title</label><br />
+        <InputText class="form-control" @bind-Value="palay.PalayTitle" />
+    </div>
+
+    <div class="mb-2">
+        <label>Credit</label><br />
+        <InputNumber class="form-control" @bind-Value="palay.PalayCredit" />
+    </div>
+
+    <div>
+        <button class="btn btn-primary" @onclick="SaveAsync">Save</button>
+        <button class="btn btn-secondary ms-2" @onclick="Back">Back</button>
+    </div>
+}
+
+@code {
+    [Parameter] public string Id { get; set; }
+
+    Palay? palay;
+
+    protected override void OnInitialized()
+    {
+        palay = PalayService.GetPalays().FirstOrDefault(p => p.PalayId == Id);
+    }
+
+    async Task SaveAsync()
+    {
+        if (palay == null) return;
+
+        await Task.Run(() => PalayService.EditPalay(palay));
+        Navigation.NavigateTo("/palays", true);
+    }
+
+    void Back() => Navigation.NavigateTo("/palays");
+}

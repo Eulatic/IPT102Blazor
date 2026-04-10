@@ -1,0 +1,462 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palayblazorweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|solutionrelative:palayblazorweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palayblazorweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|solutionrelative:palayblazorweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palayblazorweb\\components\\pages\\editpalay.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|solutionrelative:palayblazorweb\\components\\pages\\editpalay.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palayblazorweb\\components\\pages\\addpalay.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|solutionrelative:palayblazorweb\\components\\pages\\addpalay.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palayblazorweb\\components\\pages\\palays.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|solutionrelative:palayblazorweb\\components\\pages\\palays.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\framework\\services\\ipalayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|solutionrelative:framework\\services\\ipalayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BCF753E-03E4-476F-8BBE-CCE4EA771749}|Domain\\Domain.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\domain\\models\\palay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BCF753E-03E4-476F-8BBE-CCE4EA771749}|Domain\\Domain.csproj|solutionrelative:domain\\models\\palay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palayblazorweb\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B520864B-0552-44FD-A8A1-1CC484BE6F1D}|PalayBlazorWeb\\PalayBlazorWeb.csproj|solutionrelative:palayblazorweb\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\framework\\repositories\\palayrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|solutionrelative:framework\\repositories\\palayrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\palaymanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\palaymanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\viewmodels\\homepalayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\viewmodels\\homepalayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\views\\homepalayview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\views\\homepalayview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\views\\homepalayview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\views\\homepalayview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\views\\addpalayview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\views\\addpalayview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\viewmodels\\addpalayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\viewmodels\\addpalayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\palaymanagement\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0AD5F4A-4535-4CCA-A937-7B9A27610541}|PalayManagement\\PalayManagement.csproj|solutionrelative:palaymanagement\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\framework\\services\\palayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|solutionrelative:framework\\services\\palayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\framework\\repositories\\ipalayrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|solutionrelative:framework\\repositories\\ipalayrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\framework\\framework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|solutionrelative:framework\\framework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\framework\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AA6233C-BE27-454C-BA8B-B1FD1FF87D8F}|Framework\\Framework.csproj|solutionrelative:framework\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BCF753E-03E4-476F-8BBE-CCE4EA771749}|Domain\\Domain.csproj|d:\\mga sawi sa pag ibig\\eulaticpalaymanagement\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5BCF753E-03E4-476F-8BBE-CCE4EA771749}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "PalayBlazorWeb\\appsettings.json",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\appsettings.json",
+              "RelativeToolTip": "PalayBlazorWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAADpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T14:54:02.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\Program.cs",
+              "RelativeDocumentMoniker": "PalayBlazorWeb\\Program.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\Program.cs",
+              "RelativeToolTip": "PalayBlazorWeb\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T14:50:22.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "PalayBlazorWeb\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "PalayBlazorWeb\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T14:42:27.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditPalay.razor",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\Components\\Pages\\EditPalay.razor",
+              "RelativeDocumentMoniker": "PalayBlazorWeb\\Components\\Pages\\EditPalay.razor",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\Components\\Pages\\EditPalay.razor",
+              "RelativeToolTip": "PalayBlazorWeb\\Components\\Pages\\EditPalay.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T14:42:23.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddPalay.razor",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\Components\\Pages\\AddPalay.razor",
+              "RelativeDocumentMoniker": "PalayBlazorWeb\\Components\\Pages\\AddPalay.razor",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\Components\\Pages\\AddPalay.razor",
+              "RelativeToolTip": "PalayBlazorWeb\\Components\\Pages\\AddPalay.razor",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T14:42:11.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Palays.razor",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\Components\\Pages\\Palays.razor",
+              "RelativeDocumentMoniker": "PalayBlazorWeb\\Components\\Pages\\Palays.razor",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayBlazorWeb\\Components\\Pages\\Palays.razor",
+              "RelativeToolTip": "PalayBlazorWeb\\Components\\Pages\\Palays.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T14:42:01.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\App.xaml.cs",
+              "RelativeDocumentMoniker": "PalayManagement\\App.xaml.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\App.xaml.cs",
+              "RelativeToolTip": "PalayManagement\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:34:47.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\App.xaml",
+              "RelativeDocumentMoniker": "PalayManagement\\App.xaml",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\App.xaml",
+              "RelativeToolTip": "PalayManagement\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T12:34:31.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomePalayView.xaml.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\Views\\HomePalayView.xaml.cs",
+              "RelativeDocumentMoniker": "PalayManagement\\Views\\HomePalayView.xaml.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\Views\\HomePalayView.xaml.cs",
+              "RelativeToolTip": "PalayManagement\\Views\\HomePalayView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:33:49.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PalayService.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Services\\PalayService.cs",
+              "RelativeDocumentMoniker": "Framework\\Services\\PalayService.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Services\\PalayService.cs",
+              "RelativeToolTip": "Framework\\Services\\PalayService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:13:50.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPalayService.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Services\\IPalayService.cs",
+              "RelativeDocumentMoniker": "Framework\\Services\\IPalayService.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Services\\IPalayService.cs",
+              "RelativeToolTip": "Framework\\Services\\IPalayService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:13:40.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PalayRepository.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Repositories\\PalayRepository.cs",
+              "RelativeDocumentMoniker": "Framework\\Repositories\\PalayRepository.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Repositories\\PalayRepository.cs",
+              "RelativeToolTip": "Framework\\Repositories\\PalayRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:13:14.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IPalayRepository.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Repositories\\IPalayRepository.cs",
+              "RelativeDocumentMoniker": "Framework\\Repositories\\IPalayRepository.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Repositories\\IPalayRepository.cs",
+              "RelativeToolTip": "Framework\\Repositories\\IPalayRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:13:03.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Framework\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Framework\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:12:39.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Framework.csproj",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Framework.csproj",
+              "RelativeDocumentMoniker": "Framework\\Framework.csproj",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Framework\\Framework.csproj",
+              "RelativeToolTip": "Framework\\Framework.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-26T12:12:18.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Palay.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Domain\\Models\\Palay.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Palay.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Domain\\Models\\Palay.cs",
+              "RelativeToolTip": "Domain\\Models\\Palay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:11:48.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-26T12:11:32.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PalayManagement\\Views\\MainWindow.xaml",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "PalayManagement\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T12:10:46.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomePalayView.xaml",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\Views\\HomePalayView.xaml",
+              "RelativeDocumentMoniker": "PalayManagement\\Views\\HomePalayView.xaml",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\Views\\HomePalayView.xaml",
+              "RelativeToolTip": "PalayManagement\\Views\\HomePalayView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T12:10:30.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddPalayView.xaml",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\Views\\AddPalayView.xaml",
+              "RelativeDocumentMoniker": "PalayManagement\\Views\\AddPalayView.xaml",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\Views\\AddPalayView.xaml",
+              "RelativeToolTip": "PalayManagement\\Views\\AddPalayView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T12:10:15.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AddPalayViewModel.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\ViewModels\\AddPalayViewModel.cs",
+              "RelativeDocumentMoniker": "PalayManagement\\ViewModels\\AddPalayViewModel.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\ViewModels\\AddPalayViewModel.cs",
+              "RelativeToolTip": "PalayManagement\\ViewModels\\AddPalayViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:09:42.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomePalayViewModel.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\ViewModels\\HomePalayViewModel.cs",
+              "RelativeDocumentMoniker": "PalayManagement\\ViewModels\\HomePalayViewModel.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\ViewModels\\HomePalayViewModel.cs",
+              "RelativeToolTip": "PalayManagement\\ViewModels\\HomePalayViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:09:32.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "PalayManagement\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "PalayManagement\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:09:21.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "PalayManagement\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "PalayManagement\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:09:07.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "PalayManagement\\Commands\\RelayCommand.cs",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "PalayManagement\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:08:23.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PalayManagement.csproj",
+              "DocumentMoniker": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\PalayManagement.csproj",
+              "RelativeDocumentMoniker": "PalayManagement\\PalayManagement.csproj",
+              "ToolTip": "D:\\Mga sawi sa pag ibig\\EulaticPalayManagement\\PalayManagement\\PalayManagement.csproj",
+              "RelativeToolTip": "PalayManagement\\PalayManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-26T12:07:41.308Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

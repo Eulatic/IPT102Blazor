@@ -1,0 +1,21 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[Palay] (Table)
+       Default Constraint: unnamed constraint on [dbo].[Palay] (Default Constraint)
+       [dbo].[AddPalay] (Procedure)
+       [dbo].[DeletePalay] (Procedure)
+       [dbo].[GetAllPalay] (Procedure)
+       [dbo].[SearchPalay] (Procedure)
+       [dbo].[UpdatePalay] (Procedure)
+
+** Supporting actions

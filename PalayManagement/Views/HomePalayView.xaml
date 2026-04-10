@@ -1,0 +1,94 @@
+﻿<UserControl x:Class="PalayManagement.Views.HomePalayView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Margin="30">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Top Panel -->
+        <StackPanel Orientation="Horizontal" Margin="0 0 0 20">
+
+            <TextBox Width="250"
+                     Height="35"
+                     Margin="0 0 10 0"
+                     VerticalContentAlignment="Center"
+                     Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}" />
+
+            <Button Content="Search"
+                    Width="100"
+                    Height="35"
+                    Margin="0 0 10 0"
+                    Background="#1976D2"
+                    Foreground="White"
+                    Command="{Binding SearchCommand}" />
+
+            <Button Content="Add Palay"
+                    Width="120"
+                    Height="35"
+                    Background="#2E7D32"
+                    Foreground="White"
+                    Command="{Binding OpenAddCommand}" />
+
+        </StackPanel>
+
+        <!-- DataGrid -->
+        <DataGrid Grid.Row="1"
+                  ItemsSource="{Binding Palays}"
+                  SelectedItem="{Binding SelectedPalay}"
+                  AutoGenerateColumns="False"
+                  CanUserAddRows="False"
+                  Background="White"
+                  AlternatingRowBackground="#F5F5F5"
+                  GridLinesVisibility="None">
+
+            <DataGrid.Columns>
+
+                <DataGridTextColumn Header="ID"
+                                    Binding="{Binding PalayId}"
+                                    IsReadOnly="True"
+                                    Width="200"/>
+
+                <DataGridTextColumn Header="Code"
+                                    Binding="{Binding PalayCode}"
+                                    Width="150"/>
+
+                <DataGridTextColumn Header="Title"
+                                    Binding="{Binding PalayTitle}"
+                                    Width="*"/>
+
+                <DataGridTextColumn Header="Credit"
+                                    Binding="{Binding PalayCredit}"
+                                    Width="150"/>
+
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Bottom Buttons -->
+        <StackPanel Grid.Row="1"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Bottom"
+                    Margin="0 0 0 10">
+            <Button Content="Update"
+        Width="100"
+        Height="35"
+        Background="#D32F2F"
+        Foreground="White"
+        Command="{Binding UpdateCommand}" />
+            
+
+            <Button Content="Delete"
+                    Width="100"
+                    Height="35"
+                    Background="#D32F2F"
+                    Foreground="White"
+                    Command="{Binding DeleteCommand}" />
+
+        </StackPanel>
+
+    </Grid>
+</UserControl>
